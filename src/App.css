@@ -1,0 +1,101 @@
+/* App shell */
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+  padding: 0.75rem var(--space);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.app-header a {
+  color: var(--text-h);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.app-header a:hover {
+  text-decoration: underline;
+}
+
+.app-brand {
+  margin-right: auto;
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: calc(var(--space) * 1.5) var(--space);
+}
+
+/* Home — lista de demos */
+.demo-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.demo-list li {
+  border-bottom: 1px solid var(--border);
+}
+
+.demo-list li:last-child {
+  border-bottom: none;
+}
+
+.demo-list a {
+  display: block;
+  padding: 0.75rem var(--space);
+  text-decoration: none;
+  color: var(--text-h);
+}
+
+.demo-list a:hover {
+  background: var(--bg);
+}
+
+.demo-list .demo-id {
+  display: inline-block;
+  min-width: 3.5rem;
+  margin-right: 0.5rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.85em;
+}
+
+/* Página de una demo */
+.demo-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+}
+
+.demo-page__header {
+  padding-bottom: var(--space);
+  border-bottom: 1px solid var(--border);
+}
+
+.demo-page__header p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.demo-page__body {
+  padding: var(--space);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.demo-page__body > *:last-child {
+  margin-bottom: 0;
+}

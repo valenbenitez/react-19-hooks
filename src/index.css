@@ -1,0 +1,78 @@
+/* Tokens */
+:root {
+  --text: #444;
+  --text-h: #111;
+  --bg: #fafafa;
+  --surface: #fff;
+  --border: #ddd;
+  --accent: #2563eb;
+  --muted: #777;
+  --mono: ui-monospace, Consolas, monospace;
+  --sans: system-ui, sans-serif;
+  --space: 1rem;
+  --max: 56rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #bbb;
+    --text-h: #f2f2f2;
+    --bg: #121212;
+    --surface: #1a1a1a;
+    --border: #333;
+    --accent: #60a5fa;
+    --muted: #888;
+  }
+}
+
+/* Reset / base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+  color: var(--text-h);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0 0 0.5rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  background: var(--border);
+  border-radius: 3px;
+}
